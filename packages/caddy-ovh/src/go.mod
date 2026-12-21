@@ -1,6 +1,6 @@
 module caddy
 
-go 1.26.10
+go 1.27.4
 
 require (
 	github.com/caddy-dns/ovh v1.1.1
